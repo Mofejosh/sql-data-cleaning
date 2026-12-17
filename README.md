@@ -17,8 +17,7 @@ The project demonstrates practical SQL data-cleaning techniques and the importan
 ## Tools & Technologies
 
 - **MySQL**
-- SQL
-- MySQL Workbench (if used)
+- MySQL Workbench 
 
 ## Data Cleaning Process
 
